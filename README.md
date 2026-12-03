@@ -9,9 +9,9 @@ Third-year BSC Software Development student at [Atu Galway](https://www.atu.ie/)
 
 **[Go-Torch](https://github.com/CiaranMccarthy1/Go-Torch)** — Deep learning framework inspired by py-torch
 
-**[Order-Book-Flux](https://github.com/CiaranMccarthy1/Order-Book-Flux)** — Rust program tracking order flow imbalance.
+**[Order-Book-Flux](https://github.com/CiaranMccarthy1/Order-Book-Flux)** — Rust program tracking order flow imbalance
 
-**[Gopher-Load](https://github.com/CiaranMccarthy1/GopherLoad)** —  L7 HTTP reverse proxy and load balancer written in Go.
+**[Dolphin](https://github.com/CiaranMccarthy1/Dolphin)** —  MySQL / MariaDB Gui client for linux
 
 
 ---
